@@ -1,8 +1,7 @@
-# Warning !!
-
-RSSClient will not be updated, you should consider migrating to FastFeed https://github.com/FastFeed/FastFeed
-
 # RSSClient
+
+> [!NOTE]
+> This project is archived: it is no longer maintained and stays here for reference. Use [FastFeed](https://github.com/FastFeed/FastFeed) instead.
 
 RSSClient is a simple to use RSS library to fetch and use RSS feeds. RSSClient is very fast!
 
